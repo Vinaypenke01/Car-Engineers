@@ -1,0 +1,122 @@
+export const cars = [
+    {
+        id: 1,
+        model: "RS e-tron GT",
+        brand: "Audi",
+        year: 2024,
+        price: 145000,
+        km: 2500,
+        fuel: "Electric",
+        transmission: "Automatic",
+        description: "Experience the future of driving with the Audi RS e-tron GT. This electric masterpiece combines breathtaking performance with sustainable luxury. Features include a panoramic glass roof, Bang & Olufsen 3D sound system, and matrix LED headlights.",
+        status: "available",
+        images: [
+            "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1614200187524-dc41162f5263?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1503376763036-066120622c74?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&q=80&w=1000"
+        ]
+    },
+    {
+        id: 2,
+        model: "911 GT3 RS",
+        brand: "Porsche",
+        year: 2023,
+        price: 285000,
+        km: 1200,
+        fuel: "Petrol",
+        transmission: "Automatic",
+        description: "The 911 GT3 RS is a road-legal race car. With its naturally aspirated 4.0-liter flat-six engine and sophisticated aerodynamics, it delivers an adrenaline-pumping driving experience.",
+        status: "available",
+        images: [
+            "https://images.unsplash.com/photo-1503376763036-066120622c74?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1614200187524-dc41162f5263?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&q=80&w=1000"
+        ]
+    },
+    {
+        id: 3,
+        model: "Model S Plaid",
+        brand: "Tesla",
+        year: 2024,
+        price: 108000,
+        km: 500,
+        fuel: "Electric",
+        transmission: "Automatic",
+        description: "Tesla Model S Plaid is the highest performing sedan ever built. With tri-motor all-wheel drive, it accelerates from 0-60 mph in 1.99 seconds.",
+        status: "available",
+        images: [
+            "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1614200187524-dc41162f5263?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1503376763036-066120622c74?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1000"
+        ]
+    },
+    {
+        id: 4,
+        model: "Huracán EVO",
+        brand: "Lamborghini",
+        year: 2022,
+        price: 320000,
+        km: 5600,
+        fuel: "Petrol",
+        transmission: "Automatic",
+        description: "The Huracán EVO is the evolution of the most successful V10-powered Lamborghini ever. It stands out for its ability to anticipate the driver's moves and cater to their desires.",
+        status: "sold",
+        images: [
+            "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1614200187524-dc41162f5263?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1503376763036-066120622c74?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1000"
+        ]
+    },
+    {
+        id: 5,
+        model: "G-Class G 63",
+        brand: "Mercedes-Benz",
+        year: 2023,
+        price: 210000,
+        km: 8900,
+        fuel: "Petrol",
+        transmission: "Automatic",
+        description: "The Mercedes-AMG G 63 is a unique combination of off-road capability and high-performance luxury. Iconic design meets powerful engineering.",
+        status: "available",
+        images: [
+            "https://images.unsplash.com/photo-1520031441872-265e4ff70366?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1614200187524-dc41162f5263?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1503376763036-066120622c74?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1000",
+            "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1000"
+        ]
+    }
+];
